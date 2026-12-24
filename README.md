@@ -226,16 +226,4 @@ All four analytical SQL queries executed successfully.
 - Migrate to PostgreSQL for larger workloads.
 - Add automated data-quality checks and continuous integration tests.
 
-## 12. Submission Notes
 
-Do not submit `.env`, API keys, downloaded datasets, or the local SQLite database unless specifically requested.
-
-Be prepared to explain:
-
-- ETL architecture and workflow.
-- Database schema and relationships.
-- Data cleaning and transformation.
-- IMDb ID-based API integration.
-- API error handling and request limits.
-- Analytical SQL queries.
-- Data quality and scalability improvements.
